@@ -1,5 +1,10 @@
 # Release notes
 
+## 0.3.20 — 2026-11-29
+
+- Fix the crash when typing a search query and load results from shared search links.
+- Show search request failures inline so the page stays usable.
+
 ## 0.3.19 — 2026-10-28
 
 - Remove retired Faro browser monitoring and private source-map collection.

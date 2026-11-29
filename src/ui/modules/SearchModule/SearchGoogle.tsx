@@ -1,4 +1,4 @@
-import type { SearchScope } from './store'
+import type { SearchScope } from './SearchForm'
 import { BASE_URL, BLOG_DIR } from '@/lib/env'
 
 export default function SearchGoogle({
@@ -7,11 +7,11 @@ export default function SearchGoogle({
 	path,
 }: {
 	query: string
-	scope: SearchScope
+	scope?: SearchScope
 	path?: string
 }) {
 	const href = [
-		`https://www.google.com/search?q=${query} `,
+		`https://www.google.com/search?q=${encodeURIComponent(query)} `,
 		`site:${BASE_URL}`,
 		scope === 'path' && path
 			? `/${path.replace(/\/?\*$/, '')}`
