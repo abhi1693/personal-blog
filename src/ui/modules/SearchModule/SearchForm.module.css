@@ -1,3 +1,6 @@
-.root:not(:hover):not(:has(:focus, .results:hover)) .results {
+.root:not([data-show-linked-results]):not(:hover):not(
+		:has(:focus, .results:hover)
+	)
+	.results {
 	display: none;
 }

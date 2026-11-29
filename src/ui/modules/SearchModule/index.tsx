@@ -1,5 +1,4 @@
-import SearchForm from './SearchForm'
-import type { SearchScope } from './store'
+import SearchForm, { type SearchScope } from './SearchForm'
 import moduleProps, { ModuleScopedCss } from '@/lib/moduleProps'
 import CTAList from '@/ui/CTAList'
 import Pretitle from '@/ui/Pretitle'
