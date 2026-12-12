@@ -14,6 +14,7 @@ jobs:
   build:
     uses: abhi1693/actions/.github/workflows/node-ci.yml@v1
     with:
+      enable-cache: true
       checks: '["lint", "typecheck", "test", "build"]'
       scripts: '{"lint": "lint", "typecheck": "typecheck", "test": "test", "build": "build"}'
       timeout-minutes: 20
